@@ -7,3 +7,6 @@
 
 ## V0.002
 - Name and scope updated across all localized UI; geometry unchanged. Homepage states rectangular plane dimensions, with optional conditional vertical height estimation. Previous QA limitations remain.
+
+## V0.003
+- PASS: static translation coverage for new Totem naming, origin, slogan and future circular measurement note in zh-Hant/en/ja; existing geometry unchanged (measure.html only updates localization asset cache version). Actual mobile camera and print checks remain pending.

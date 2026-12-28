@@ -1,6 +1,6 @@
 # P159 照相測尺寸 | Photo Dimension Measurement | 写真寸法測定
 
-Web Version **V0.002** · adoption target **SBI-P-SDS v4.0** (verification pending).
+Web Version **V0.003** · adoption target **SBI-P-SDS v4.0** (verification pending).
 Owner confirmed three languages (default zh-Hant) and custom JPG explanatory homepage 2026-12-28. Original Totem Measure v0.4 preserved at legacy/totem-measure.html. The operational version preserves the computational geometry and adds localized UI, navigation, keyboard controls and card-type switching. No markerless mode implemented.
 
 - index.html: explanatory homepage; measure.html: local photo processing; totem.html: print templates, actual size 100%.
@@ -13,3 +13,5 @@ Owner confirmed three languages (default zh-Hant) and custom JPG explanatory hom
 - See docs/qa.md and docs/identification-review.md.
 
 - V0.002: renamed to Photo Dimension Measurement and clarified rectangular-plane scope; measurement algorithm unchanged.
+
+- V0.003: official Totem naming, bilingual tagline, inspiration from Inception (2010), and three-language explanation. Circular diameter measurement documented as a possible future extension; no measurement algorithm changes.
