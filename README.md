@@ -1,6 +1,6 @@
-# P159 照相測距 | Photo Distance Measurement | 写真測距
+# P159 照相測尺寸 | Photo Dimension Measurement | 写真寸法測定
 
-Web Version **V0.001** · adoption target **SBI-P-SDS v4.0** (verification pending).
+Web Version **V0.002** · adoption target **SBI-P-SDS v4.0** (verification pending).
 Owner confirmed three languages (default zh-Hant) and custom JPG explanatory homepage 2026-12-28. Original Totem Measure v0.4 preserved at legacy/totem-measure.html. The operational version preserves the computational geometry and adds localized UI, navigation, keyboard controls and card-type switching. No markerless mode implemented.
 
 - index.html: explanatory homepage; measure.html: local photo processing; totem.html: print templates, actual size 100%.
@@ -11,3 +11,5 @@ Owner confirmed three languages (default zh-Hant) and custom JPG explanatory hom
 - Deploy static files at https://bagilu.github.io/P159/ from main root. Existing index-only baseline preserved via Git history and legacy page.
 - Measurements and image export are browser-local. Homepage analytics does not receive measurement photos.
 - See docs/qa.md and docs/identification-review.md.
+
+- V0.002: renamed to Photo Dimension Measurement and clarified rectangular-plane scope; measurement algorithm unchanged.

@@ -4,3 +4,6 @@
 - REVIEW: actual mobile camera capture, touch controls, image export, screen-reader navigation, visual overflow on physical devices, and print dimension validation. Local Chromium executable unavailable; public cloud browser verified homepage, JPG loading (1400 px), English/Japanese/Traditional Chinese switching, cross-page language persistence and back navigation. Mobile real camera and download/print remain pending.
 - PASS: authorized central P101 registration confirmed P159 / https://bagilu.github.io / enabled=true; observed one page_view, heartbeat and session_end in central database after opening published homepage. REVIEW: P101 management dashboard and central infrastructure retention, rate limits, and opt-out must be verified by owner. No formal SDS compliance statement pending complete applicable QA.
 - QA 01–13 database/auth-related rules: N/A (no app tables/RPC/auth). QA-12 applicable config/secret scan PASS. Poster/ZIP rules N/A for requested direct static repository delivery; no poster requested. QA 42–48 N/A (no dynamic content). Public-value identification and translations review pending final manual acceptance.
+
+## V0.002
+- Name and scope updated across all localized UI; geometry unchanged. Homepage states rectangular plane dimensions, with optional conditional vertical height estimation. Previous QA limitations remain.
